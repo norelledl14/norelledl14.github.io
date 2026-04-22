@@ -164,3 +164,44 @@ p {
   opacity: 1;
   transform: translateY(0);
 }
+
+@media (max-width: 768px) {
+
+  /* Stack photo grid to 1 or 2 columns */
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  /* Fix the intro image — it's hardcoded to 800px wide */
+  .intro img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Fix .headingb — it has a fixed 500px width that overflows on phones */
+  .headingb {
+    width: 90%;
+    height: auto;
+    padding: 15px 10px;
+    font-size: 1.2rem;
+  }
+
+  /* Fix h3 same issue */
+  h3 {
+    width: 90%;
+    height: auto;
+    padding: 15px 10px;
+  }
+
+  /* Spotify player full width on mobile */
+  .spotify {
+    width: 95%;
+  }
+
+  /* Reduce section padding so content isn't cramped */
+  section {
+    padding: 40px 20px;
+  }
+
+}
