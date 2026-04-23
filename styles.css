@@ -37,6 +37,14 @@ h1 {
 
 }
 
+@font-face {
+  font-family: 'Atlantic Cruise';
+  src: url('Atlantic_Cruise-Demo.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 .headinga {
     height: 70px;
     font-family: 'Atlantic Cruise', sans-serif;
